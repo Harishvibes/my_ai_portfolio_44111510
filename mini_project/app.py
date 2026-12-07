@@ -4,6 +4,8 @@ import json
 import pandas as pd
 import streamlit as st
 from groq import Groq
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parent
 
 # ---------------- PAGE CONFIGURATION ----------------
 
@@ -71,7 +73,7 @@ try:
     if uploaded_file is not None:
         df = pd.read_csv(uploaded_file)
     elif use_sample:
-        df = pd.read_csv("data/movies.csv")
+        df = pd.read_csv(BASE_DIR / "data" / "movies.csv")
 
 except Exception as error:
     st.error(f"Unable to read CSV file: {error}")
