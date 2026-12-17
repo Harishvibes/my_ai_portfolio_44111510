@@ -59,6 +59,5 @@ Deployment (Streamlit Community Cloud): main file `4-ai-mini-project/app.py`; ad
 ├── .gitignore
 ├── test-log.md
 ├── data/movies.csv
-├── prompts/            (all prompts)
 └── docs/               (project documentation PDF, test input files)
 ```
