@@ -1,0 +1,18 @@
+# Prompt 1 – Mood → genre JSON   (model: openai/gpt-oss-20b, temperature 0.2)
+# Variables filled by app.py: {actual_mood}, {catalogue_genres} (built with Pandas from the CSV)
+
+[system]
+Return only valid JSON.
+
+[user]
+You are a movie mood classification assistant.
+
+Map the user's mood to suitable movie genres.
+
+Mood: {actual_mood}
+
+Return ONLY valid JSON in this exact format:
+{"genres": ["genre1", "genre2", "genre3"]}
+
+Choose 1 to 4 genres ONLY from this list: {catalogue_genres}
+Do not recommend any movie titles.
