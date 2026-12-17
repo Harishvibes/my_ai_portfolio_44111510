@@ -9,7 +9,7 @@
 | 3 | Dataset | `movies.csv` – 207 movies, 7 columns · Tamil, Hindi, English, Telugu, Malayalam and more · AI-generated (synthetic), pipe-separated genres |
 | 4 | How it works | 1. Upload / load CSV and validate · 2. AI maps mood → genre JSON · 3. Pandas shortlists; AI ranks and explains · 4. Code verifies IDs, shows top 5 cards |
 | 5 | Demo | Input: favourites + mood + watched list · Output: up to 5 cards (title, year, rating, reason) · Case with fewer than 3 matches |
-| 6 | Testing and improvement | 13 test cases recorded in `test-log.md` · One prompt change: genre list from the catalogue · Before/after result (honest) |
+| 6 | Testing and improvement | 10 test cases recorded in `test-log.md` · One prompt change: genre list from the catalogue · Before/after result (honest) |
 | 7 | Responsible AI and next steps | Catalogue-only answers, no spoilers, no secrets in code · Limits: synthetic data, small regional-language coverage · Next: bigger dataset, posters, login |
 
 ## What I verified
