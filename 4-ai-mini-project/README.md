@@ -7,7 +7,7 @@
 **Problem (one line):** Users find it slow to pick a movie from a large catalogue, and generic suggestions ignore their mood and favourite films.
 **Solution:** an app where the user enters favourite movies and a mood; Pandas shortlists from the catalogue and an AI explains its picks – only from the catalogue.
 
-**Dataset:** `data/movies.csv` – 207 movies, 7 columns (`movie_id, title, language, genres, year, rating, plot`), genres separated by `|`. Source: **synthetic – generated with an AI tool** using a dataset prompt (see `../1-prompt-templates/04-task-decomposition-dataset.md`), checked with Pandas (207 unique IDs, no missing values, no duplicate titles). Ratings and years are not guaranteed to be real. No personal data.
+**Dataset:** `data/movies.csv` – 207 movies, 7 columns (`movie_id, title, language, genres, year, rating, plot`), genres separated by `|`. Source: **synthetic – generated with an AI tool** using a dataset prompt (see `../1-prompt-templates/Task Decomposition.pdf`), checked with Pandas (207 unique IDs, no missing values, no duplicate titles). Ratings and years are not guaranteed to be real. No personal data.
 
 ## 2. AI workflow and prompts
 | Step | What happens | Done by |
@@ -24,8 +24,8 @@ All prompts are in [`prompts/`](./prompts). If fewer than 3 movies match, the ap
 `openai/gpt-oss-20b` through the **Groq API** only (`temperature` 0.2 for mood mapping, 0.3 for ranking).
 
 ## 4. Test results (pass / fail)
-13 test cases are in [`test-log.md`](./test-log.md), including a favourite that is not in the catalogue, unusual mood words, and a fewer-than-3-matches case.
-**Result:** ⚠ FILL – "X passed, Y failed out of 13" (copy from the Final Test Summary in `test-log.md`).
+10 test cases are in [`test-log.md`](./test-log.md), including a favourite that is not in the catalogue, unusual mood words, and a fewer-than-3-matches case.
+**Result:** ⚠ FILL – "X passed, Y failed out of 10" (copy from the Final Test Summary in `test-log.md`).
 **Failures and reasons:** ⚠ FILL – one line per failure, or "none".
 
 ## 5. Improvement and re-test
